@@ -69,6 +69,22 @@
                 </div>
             </div>
 	</a>	
+	
+	<a href="pemasiri_eng.php" class="card-link">
+            <div class="meditation">
+                <div class="teacher-image teacher-1">
+                    <img src="../../images/pemasiri.jpg"
+                         alt="G Pemasiri Thero">
+                </div>
+                <div style="flex:1">
+                    <h3>Gampaha Pemasiri Nayaka Thero</h3>
+<p>Venerable Gampaha Pemasiri Nayaka Thero is a well known meditation
+teacher in Sri Lanka. He is the chief incumbent of the Lanka Vipassana Centre 
+(Sumathipala Na Himi Senasun Arana) in Colombo.</p>
+                </div>
+            </div>
+	</a>	
+	
 		
 	<a href="dhammagaru_eng.php" class="card-link">
             <div class="meditation">
