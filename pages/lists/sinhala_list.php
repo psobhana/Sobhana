@@ -28,7 +28,6 @@
 	</a> -->
 
 
-		
 	<a href="punnaji_sin.php" class="card-link">
             <div class="meditation">
                 <div class="teacher-image teacher-1">
@@ -43,7 +42,25 @@
                 </div>
             </div>
 	</a>
+
+
+	<a href="pemasiri_sin.php" class="card-link">
+            <div class="meditation">
+                <div class="teacher-image teacher-1">
+                    <img src="../../images/pemasiri.jpg"
+                         alt="G Pemasiri Thero">
+                </div>
+                <div style="flex:1">
+                    <h3>පූජ්‍ය ගම්පහ පේමසිරි නායක හිමිපාණන් වහන්සේ</h3>
+                    <p>අපවත් වී වදාළ, පූජ්‍ය ගම්පහ පේමසිරි නායක හිමිපාණන් වහන්සේ බෞද්ධ භාවනාව 
+				සම්බන්ධව ලක්දිව වැඩවිසූ ප්‍රවීණතම තෙරුන් වහන්සේ නමක් ලෙස සැලකේ. 
+				උන්වහන්සේ දෙල්ගොඩ කඳුබොඩ සිරිසුමතිපාල සෙනසුන් අරණහෙි ප්‍රධාන 
+				කම්මට්ඨානාචාර්යවරයන් වහන්සේ ලෙස දීර්ඝ කාලයක් කටයුතු කළහ.</p>
+                </div>
+            </div>
+	</a>
 	
+
 	
 	<a href="dhammagaru_sin.php" class="card-link">
             <div class="meditation">
