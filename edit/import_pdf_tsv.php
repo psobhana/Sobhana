@@ -43,28 +43,28 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['tsv_file'])) {
                 }
 
                 // Ensure at least 14 columns (id + 13 data fields)
-                if (count($line) < 14) {
-                    // pad missing columns with empty string
-                    $line = array_pad($line, 14, '');
-                }
+                
+						$line = array_pad($line, 14, '');
 
                 try {
 
-                    $insert->execute([
-                        trim($line[1]),  // file_number
-                        trim($line[2]),  // talk_number 
-                        trim($line[3]),  // list
-                        trim($line[4]),  // author
-                        trim($line[5]),  // title
-                        is_numeric($line[6]) ? $line[6] : null, // year
-                        trim($line[7]),  // backed
-                        trim($line[8]), // public
-                        trim($line[9]), // audience
-                        trim($line[10]), // language
-                        trim($line[11]), // country
-                        trim($line[12]) !== '' ? trim($line[14]) : null, // translator
-                        trim($line[13]) !== '' ? trim($line[15]) : null  // notes
-                    ]);
+                    
+$insert->execute([
+    trim($line[1]),  // file_number
+    trim($line[2]),  // talk_number
+    trim($line[3]),  // list
+    trim($line[4]),  // author
+    trim($line[5]),  // title
+    is_numeric($line[6]) ? $line[6] : null, // year
+    trim($line[7]),  // backed
+    trim($line[8]),  // public
+    trim($line[9]),  // audience
+    trim($line[10]), // language
+    trim($line[11]), // country
+    trim($line[12]) !== '' ? trim($line[12]) : null, // translator
+    trim($line[13]) !== '' ? trim($line[13]) : null  // notes
+]);
+
 
                     $rowCount++;
 
@@ -95,6 +95,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['tsv_file'])) {
 <meta charset="UTF-8">
 <title>Import TSV</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="shortcut icon" href="include/edit.svg">
 <?php include 'include/formats.php'; ?>
 <style>
 input[type=file] {

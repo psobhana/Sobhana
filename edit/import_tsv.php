@@ -97,6 +97,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['tsv_file'])) {
 <meta charset="UTF-8">
 <title>Import TSV</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="shortcut icon" href="include/edit.svg">
 <?php include 'include/formats.php'; ?>
 <style>
 input[type=file] {
